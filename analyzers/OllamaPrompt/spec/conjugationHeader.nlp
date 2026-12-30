@@ -12,7 +12,7 @@
 <1,1> vareq("text","conjugations");
 
 @POST
-pnrename(X(3),"_conjugation");
+pnrename(X3,"_conjugation");
 
 @RULES
 _xNIL <-

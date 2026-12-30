@@ -8,16 +8,16 @@
 
 @DECL
 
-TallyAttr(L("attr"),L("val")) {
-    if (L("attr")) {
-        L("attr") = strtolower(L("attr"));
-        L("con") = getconcept(G("attrs"),L("attr"));
-        IncrementCount(L("con"),"attr");
+TallyAttr(L.attr,L.val) {
+    if (L.attr) {
+        L.attr = strtolower(L.attr);
+        L.con = getconcept(G.attrs,L.attr);
+        IncrementCount(L.con,"attr");
 
-        if (L("attr") == "language") {
-            L("con") = getconcept(G("languages"),L("val"));
-            IncrementCount(L("con"),"lang");            
-            IncrementCount(G("languages"),"count");            
+        if (L.attr == "language") {
+            L.con = getconcept(G.languages,L.val);
+            IncrementCount(L.con,"lang");            
+            IncrementCount(G.languages,"count");            
         }
     }        
 }

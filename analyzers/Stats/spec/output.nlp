@@ -8,11 +8,11 @@
 
 @CODE
 
-if (G("$islastfile") || !G("$isdirrun")) {
-    sortchilds(G("attrs"));
-    sortchilds(G("languages"));
-    SaveKB("attrs.kbb",G("attrs"),2);
-    SaveKB("languages.kbb",G("languages"),2);
+if (G.$islastfile || !G.$isdirrun) {
+    sortchilds(G.attrs);
+    sortchilds(G.languages);
+    SaveKB("attrs.kbb",G.attrs,2);
+    SaveKB("languages.kbb",G.languages,2);
 }
 
 @@CODE

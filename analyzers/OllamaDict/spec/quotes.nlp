@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-S("text") = N("$text",2);
-if (N("type",2)) S("type") = N("type",2);
+S.text = N2.$text;
+if (N2.type) S.type = N2.type;
 single();
 
 @RULES

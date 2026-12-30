@@ -9,7 +9,7 @@
 @PATH _ROOT _wordZone _conjugations _brackets
 
 @POST
-AddConjugationAttr(X(2),X(4),N("attr"),N("val"));
+AddConjugationAttr(X2,X4,N.attr,N.val);
 
 @RULES
 _xNIL <-

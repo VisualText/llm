@@ -9,10 +9,10 @@
 @PATH _ROOT _wordZone _LINE
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1));
-if (N("type",1)) S("type") = N("type",1);
-S("val") = N("$text",3);
+S.attr = N1.text;
+TallyAttr(N1.text);
+if (N1.type) S.type = N1.type;
+S.val = N3.$text;
 single();
 
 @RULES
@@ -23,10 +23,10 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1));
-if (N("type",1)) S("type") = N("type",1);
-S("val") = N("text",3);
+S.attr = N1.text;
+TallyAttr(N1.text);
+if (N1.type) S.type = N1.type;
+S.val = N3.text;
 single();
 
 @RULES
@@ -37,10 +37,10 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1));
-if (N("type",1)) S("type") = N("type",1);
-S("val") = N("text",3);
+S.attr = N1.text;
+TallyAttr(N1.text);
+if (N1.type) S.type = N1.type;
+S.val = N3.text;
 single();
 
 @RULES
@@ -51,10 +51,10 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1));
-if (N("type",1)) S("type") = N("type",1);
-S("multival") = 1;
+S.attr = N1.text;
+TallyAttr(N1.text);
+if (N1.type) S.type = N1.type;
+S.multival = 1;
 single();
 
 @RULES

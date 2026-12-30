@@ -9,8 +9,8 @@
 @PATH _ROOT _wordZone _LINE
 
 @POST
-S("attr") = N("text",1);
-S("val") = N("$text",3);
+S.attr = N1.text;
+S.val = N3.$text;
 single();
 
 @RULES
@@ -21,8 +21,8 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-S("val") = N("text",3);
+S.attr = N1.text;
+S.val = N3.text;
 single();
 
 @RULES
@@ -33,7 +33,7 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
+S.attr = N1.text;
 single();
 
 @RULES

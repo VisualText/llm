@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("con") = N("con",1);
+S.con = N1.con;
 single();
 
 @RULES

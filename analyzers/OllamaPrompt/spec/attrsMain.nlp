@@ -9,7 +9,7 @@
 @PATH _ROOT _wordZone _LINE
 
 @POST
-AddAttribute(X(2),N(1));
+AddAttribute(X2,N1);
 
 @RULES
 _xNIL <-

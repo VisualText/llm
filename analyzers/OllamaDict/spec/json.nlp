@@ -9,7 +9,7 @@
 @PATH _ROOT _wordZone
 
 @POST
-X("json",2) = 1;
+X2.json = 1;
 single();
 
 @RULES

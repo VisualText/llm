@@ -8,6 +8,6 @@
 
 @CODE
 
-SaveKB("mykb.kbb",G("words"),2);
+SaveKB("mykb.kbb",G.words,2);
 
 @@CODE
