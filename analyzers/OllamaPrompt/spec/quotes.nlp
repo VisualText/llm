@@ -9,7 +9,7 @@
 @PATH _ROOT _wordZone _LINE
 
 @POST
-S("text") = N("$text",2);
+S.text = N2.$text;
 single();
 
 @RULES

@@ -9,8 +9,8 @@
 @PATH _ROOT _wordZone _LINE _attr _squares
 
 @POST
-L("con") = MakeCountCon(X("con",4),"val");
-addstrval(L("con"),X("attr",4),N("text",1));
+L.con = MakeCountCon(X4.con,"val");
+addstrval(L.con,X4.attr,N1.text);
 
 @RULES
 _xNIL <-

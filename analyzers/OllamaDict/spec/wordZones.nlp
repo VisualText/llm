@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("word") = N("word",1);
-S("con") = getconcept(G("words"),N("word",1));
+S.word = N1.word;
+S.con = getconcept(G.words,N1.word);
 single();
 
 @RULES

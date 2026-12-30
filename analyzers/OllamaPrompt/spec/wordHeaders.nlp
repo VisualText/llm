@@ -9,10 +9,10 @@
 @NODES _LINE
 
 @POST
-X("word",2) = N("$text",3);
+X2.word = N3.$text;
 excise(5,5);
-pnrename(X(2),"_wordHeader");
-X("con",2) = getconcept(G("words"),N("$text",3));
+pnrename(X2,"_wordHeader");
+X2.con = getconcept(G.words,N3.$text);
 
 @RULES
 _xNIL <-

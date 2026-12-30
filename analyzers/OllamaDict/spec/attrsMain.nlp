@@ -9,7 +9,7 @@
 @PATH _ROOT _wordZone _json
 
 @POST
-AddAttribute(X("con",2),N(1));
+AddAttribute(X2.con,N1);
 
 @RULES
 _xNIL <-

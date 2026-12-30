@@ -9,9 +9,9 @@
 @PATH _ROOT _LINE
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1),N("$text",3));
-S("val") = N("$text",3);
+S.attr = N1.text;
+TallyAttr(N1.text,N3.$text);
+S.val = N3.$text;
 single();
 
 @RULES
@@ -22,9 +22,9 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1),N("$text",3));
-S("val") = N("text",3);
+S.attr = N1.text;
+TallyAttr(N1.text,N3.$text);
+S.val = N3.text;
 single();
 
 @RULES
@@ -35,9 +35,9 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1),N("$text",3));
-S("val") = N("text",3);
+S.attr = N1.text;
+TallyAttr(N1.text,N3.$text);
+S.val = N3.text;
 single();
 
 @RULES
@@ -48,9 +48,9 @@ _attr <-
 	@@
 
 @POST
-S("attr") = N("text",1);
-TallyAttr(N("text",1),N("$text",3));
-S("multival") = 1;
+S.attr = N1.text;
+TallyAttr(N1.text,N3.$text);
+S.multival = 1;
 single();
 
 @RULES

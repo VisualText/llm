@@ -9,7 +9,7 @@
 @PATH _ROOT _wordZone _LINE
 
 @POST
-pnrename(X(3),"_brackets");
+pnrename(X3,"_brackets");
 
 @RULES
 _brackets <-
